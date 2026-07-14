@@ -47,6 +47,13 @@ Also basic knowledge of:
 
 ---
 
+## 🧬 My statistics:
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Tormyze&rank_icon=github&custom_title=Tormyze'%20Stats&show_icons=true&include_all_commits=true)](https://github-stats-extended.vercel.app/api?username=Tormyze&rank_icon=github&custom_title=Tormyze'%20Stats&show_icons=true&include_all_commits=true)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Tormyze&layout=compact&langs_count=4)](https://github-stats-extended.vercel.app/api/top-langs?username=Tormyze&layout=compact&langs_count=4)
+
+---
+
 ## 👤 Contact
 
 ✅ Open to Work!
@@ -58,10 +65,3 @@ Contact me for business.
 
 The greatest thing you can do for yourself is to **follow your passions** and make your future more unique than ever.<br>
 😎 Don't forget to dap me up if we meet around, haha!
-
----
-
-#### My statistics:
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tormyze&show_icons=true&theme=dracula&include_all_commits=true&count_private=true)](https://github.com/@tormyze)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tormyze&layout=compact&langs_count=7&theme=dracula)](https://github.com/@tormyze)
