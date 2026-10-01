@@ -27,10 +27,13 @@ I also:
 ## 🛠️ Tech Stack
 **Programming languages** and **technologies**:
 
+![Figma](https://img.shields.io/badge/Figma-black?logo=figma)
 ![Vercel](https://img.shields.io/badge/Vercel-black?logo=vercel)
 ![Vite](https://img.shields.io/badge/Vite-black?logo=vite)
 ![Npm](https://img.shields.io/badge/Npm-black?logo=npm&logoColor=red)
 ![React](https://img.shields.io/badge/React-black?logo=react)
+![React Router](https://img.shields.io/badge/React_Router-black?logo=reactrouter)
+![TypeScript](https://img.shields.io/badge/Typescript-black?logo=Typescript)
 ![TailwindCss](https://img.shields.io/badge/TailwindCss-black?logo=tailwindcss)
 ![JavaScript](https://img.shields.io/badge/Javascript-black?logo=javascript)
 ![Sass](https://img.shields.io/badge/Scss-black?logo=sass)
