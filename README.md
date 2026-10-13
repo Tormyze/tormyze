@@ -2,45 +2,46 @@
 
 👋Hello! My name is **Paulo**.
 
-![New Tormyze](https://github.com/user-attachments/assets/a55e42e7-143d-4aff-a800-43ed0c868e7f)
+![Tormyze](https://github.com/user-attachments/assets/a55e42e7-143d-4aff-a800-43ed0c868e7f)
 
 ---
 
-**Software Engineering** student focused on building Front-end **result-oriented** software products, always following **UI/UX** best practices for responsive design and working alongside **AI** across the entire workflow. Often developing many different projects, improving skills and constantly learning new concepts. As a **tech lover**, I'm always **exploring** new tools, **organizing** code, **applying good practices** and **absorving** every valuable knowledge from the area.
+**Software Engineering** student focused on building **Full-Stack result-oriented** software products, always following **UI/UX** best practices for responsive design, clean RESTful architectures, and working alongside **AI** across the entire workflow. Often developing many different projects, improving skills and constantly learning new concepts. As a **tech lover**, I'm always **exploring** new tools, **organizing** code, **applying good practices** and **absorbing** every valuable knowledge from the area.
 
 ## 🚀 Workflow:
-* 🤖 **AI-assisted** development
-* ⚛️ **SPA** with **atomic components**
-* 💻 Building **responsive layouts**
-* 🧬 Applying **clean code** practices
-* 🗂️ Managing **software architecture** separation of concerns
-* 📚 Evolving as a **Front-end** developer
+- 🤖 **AI-assisted** development
+- ⚛️ **SPA & RESTful APIs** with decoupled architecture
+- 💻 Building **responsive layouts** & scalable backends
+- 🧬 Applying **clean code** & SOLID practices
+- 🗂️ Managing **software architecture** separation of concerns
+- 📚 Evolving as a **Full-Stack** developer
 
 I also:
-* ❤️ Love to study technology
-* 💡 Create different projects
-* 🗣️ Often interested on chatting
-* 🥽 Ready to go through new challenges
+- ❤️ Love to study technology
+- 💡 Create different projects
+- 🗣️ Often interested on chatting
+- 🥽 Ready to go through new challenges
 
 ---
 
 ## 🛠️ Tech Stack
 **Programming languages** and **technologies**:
 
-![Figma](https://img.shields.io/badge/Figma-black?logo=figma)
-![Vercel](https://img.shields.io/badge/Vercel-black?logo=vercel)
-![Vite](https://img.shields.io/badge/Vite-black?logo=vite)
-![Npm](https://img.shields.io/badge/Npm-black?logo=npm&logoColor=red)
 ![React](https://img.shields.io/badge/React-black?logo=react)
-![React Router](https://img.shields.io/badge/React_Router-black?logo=reactrouter)
 ![TypeScript](https://img.shields.io/badge/Typescript-black?logo=Typescript)
+![Node.js](https://img.shields.io/badge/Node.js-black?logo=nodedotjs)
+![Express](https://img.shields.io/badge/Express-black?logo=express)
+![Prisma](https://img.shields.io/badge/Prisma-black?logo=prisma)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-black?logo=postgresql)
+![Supabase](https://img.shields.io/badge/Supabase-black?logo=supabase)
 ![TailwindCss](https://img.shields.io/badge/TailwindCss-black?logo=tailwindcss)
 ![JavaScript](https://img.shields.io/badge/Javascript-black?logo=javascript)
-![Sass](https://img.shields.io/badge/Scss-black?logo=sass)
-![Css3](https://img.shields.io/badge/Css3-black?logo=css&logoColor=blue)
-![Html5](https://img.shields.io/badge/Html5-black?logo=html5)
-![GitHub](https://img.shields.io/badge/GitHub-black?logo=github)
+![Vite](https://img.shields.io/badge/Vite-black?logo=vite)
+![Vercel](https://img.shields.io/badge/Vercel-black?logo=vercel)
+![Render](https://img.shields.io/badge/Render-black?logo=render)
+![Figma](https://img.shields.io/badge/Figma-black?logo=figma)
 ![Git](https://img.shields.io/badge/Git-black?logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-black?logo=github)
 
 Also basic knowledge of:
 
