@@ -27,16 +27,16 @@ I also:
 ## 🛠️ Tech Stack
 **Programming languages** and **technologies**:
 
-![React](https://img.shields.io/badge/React-black?logo=react)
 ![TypeScript](https://img.shields.io/badge/Typescript-black?logo=Typescript)
+![JavaScript](https://img.shields.io/badge/Javascript-black?logo=javascript)
+![React](https://img.shields.io/badge/React-black?logo=react)
 ![Node.js](https://img.shields.io/badge/Node.js-black?logo=nodedotjs)
 ![Express](https://img.shields.io/badge/Express-black?logo=express)
-![Prisma](https://img.shields.io/badge/Prisma-black?logo=prisma)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-black?logo=postgresql)
-![Supabase](https://img.shields.io/badge/Supabase-black?logo=supabase)
-![TailwindCss](https://img.shields.io/badge/TailwindCss-black?logo=tailwindcss)
-![JavaScript](https://img.shields.io/badge/Javascript-black?logo=javascript)
+![Prisma](https://img.shields.io/badge/Prisma-black?logo=prisma)
 ![Vite](https://img.shields.io/badge/Vite-black?logo=vite)
+![Docker](https://img.shields.io/badge/Docker-black?logo=docker)
+![Supabase](https://img.shields.io/badge/Supabase-black?logo=supabase)
 ![Vercel](https://img.shields.io/badge/Vercel-black?logo=vercel)
 ![Render](https://img.shields.io/badge/Render-black?logo=render)
 ![Figma](https://img.shields.io/badge/Figma-black?logo=figma)
