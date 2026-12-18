@@ -2,19 +2,20 @@
 
 👋Hello! My name is **Paulo**.
 
-![Tormyze](https://github.com/user-attachments/assets/a55e42e7-143d-4aff-a800-43ed0c868e7f)
+![Tormyze](https://github.com/user-attachments/assets/73050cd3-a8d4-49a6-94a5-308a39e0c9b9)
 
 ---
 
-**Software Engineering** student focused on building **Full-Stack result-oriented** software products, always following **UI/UX** best practices for responsive design, clean RESTful architectures, and working alongside **AI** across the entire workflow. Often developing many different projects, improving skills and constantly learning new concepts. As a **tech lover**, I'm always **exploring** new tools, **organizing** code, **applying good practices** and **absorbing** every valuable knowledge from the area.
+**Software Engineering** student focused on building **Full-Stack result-oriented** software products, bridging **Design Systems & UI/UX** craftsmanship with clean, scalable architectures and working alongside **AI** across the entire workflow. From interactive frontends with **Next.js** and **Tailwind CSS** to decoupled **RESTful APIs**, I love turning ideas into polished digital products. As a **tech lover**, I'm always **exploring** new tools, **organizing** code, **applying good practices** and **absorbing** every valuable knowledge from the area.
 
 ## 🚀 Workflow:
-- 🤖 **AI-assisted** development
-- ⚛️ **SPA & RESTful APIs** with decoupled architecture
-- 💻 Building **responsive layouts** & scalable backends
-- 🧬 Applying **clean code** & SOLID practices
+- 🤖 **AI-assisted** engineering & rapid prototyping
+- 🎨 **Design Systems & UI/UX** consistency (from Figma tokens to code)
+- ⚛️ **SPA, SSR & RESTful APIs** with decoupled architecture
+- 💻 **Mobile-first responsive layouts** & accessible 60fps micro-interactions
+- 🧬 Applying **clean code**, modular components & SOLID practices
 - 🗂️ Managing **software architecture** separation of concerns
-- 📚 Evolving as a **Full-Stack** developer
+- 📚 Constantly evolving as a **Full-Stack** developer
 
 I also:
 - ❤️ Love to study technology
@@ -25,11 +26,13 @@ I also:
 ---
 
 ## 🛠️ Tech Stack
-**Programming languages** and **technologies**:
+**Programming languages**, **frameworks** and **technologies**:
 
 ![TypeScript](https://img.shields.io/badge/Typescript-black?logo=Typescript)
 ![JavaScript](https://img.shields.io/badge/Javascript-black?logo=javascript)
 ![React](https://img.shields.io/badge/React-black?logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-black?logo=nextdotjs)
+![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-black?logo=tailwindcss)
 ![Node.js](https://img.shields.io/badge/Node.js-black?logo=nodedotjs)
 ![Express](https://img.shields.io/badge/Express-black?logo=express)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-black?logo=postgresql)
@@ -61,11 +64,11 @@ Also basic knowledge of:
 ## 👤 Contact
 
 ✅ Open to Work!
-Contact me for business.
+Contact me for business, freelance projects, or opportunities.
 
-> [LinkedIn](https://www.linkedin.com/in/paulojr-tormyze/)
+> 🌐 [Portfolio](https://portfolio-delta-virid-61.vercel.app) • 💼 [LinkedIn](https://www.linkedin.com/in/paulojr-tormyze/)
 
 ---
 
 The greatest thing you can do for yourself is to **follow your passions** and make your future more unique than ever.<br>
-😎 Don't forget to dap me up if we meet around, haha!
+😎 Don't forget to dap me up if we meet around, haha
